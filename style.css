@@ -1,0 +1,43 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+canvas {
+  display: block;
+}
+#leafletMap { 
+  height: 100vh; 
+}
+
+/* Recenter Map Button */
+#mapRecenterButton {
+  background: white;
+  position: absolute;
+  top: 75px;
+  left: 10px;
+  z-index: 1050; /* to make it show above the leaflet map layer */
+}
+
+/* Splash screen */
+/* Make sure modal button shows on top of map */
+.btn-primary[data-bs-target="#splashScreenModal"] {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 1050; /* to make it show above the leaflet map layer */
+}
+
+/* Make sure modal backdrop shows on top of map */
+.modal-backdrop {
+  z-index: 1040 !important;
+}
+
+/* Make sure modal shows on top of map */
+.modal {
+  z-index: 1060 !important;
+}
+
+/* For toggling button display */
+.hide {
+  display: none;
+}
